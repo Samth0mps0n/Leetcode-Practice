@@ -3,3 +3,12 @@
 
 #Return the result table in any order.
 SELECT product_id FROM products WHERE low_fats = 'Y' AND recyclable = 'Y';
+#Leet Code 584 Find Customer Referee
+#Find the names of the customer that are either:
+
+#1.referred by any customer with id != 2.
+#2.not referred by any customer.
+Return the result table in any order.
+SELECT name 
+FROM Customer 
+WHERE referee_id IS null OR referee_id != 2;
